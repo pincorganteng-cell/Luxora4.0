@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXÓRA - Brand Presentation</title>
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Logo & Judul) & Montserrat (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Kustomisasi Font Global */
+        * { font-family: 'Montserrat', sans-serif; }
+        .font-cinzel { font-family: 'Cinzel', serif !important; }
+        
+        /* Format Slide 16:9 untuk Dicetak ke PDF */
+        .slide-container {
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            max-width: 1280px;
+            margin: 20px auto;
+            background-color: #F8F6F2; /* Pearl White */
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            page-break-after: always; /* Memisahkan setiap slide saat dicetak */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 60px;
+            box-sizing: border-box;
+            border: 1px solid rgba(13, 13, 13, 0.05);
+        }
+
+        /* Ornamen Garis Emas Khas LUXÓRA */
+        .gold-line {
+            height: 1px;
+            width: 60px;
+            background-color: #D4AF37;
+        }
+        .gold-line-long {
+            height: 1px;
+            width: 100px;
+            background-color: #D4AF37;
+        }
+        .gold-border-left {
+            border-left: 3px solid #D4AF37;
+            padding-left: 20px;
+        }
+
+        /* Kotak Slot Gambar (Agar Mudah Diedit di Canva) */
+        .image-slot {
+            border: 2px dashed #D4AF37;
+            background-color: rgba(212, 175, 55, 0.05);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #8C8C8C;
+            font-size: 12px;
+            text-align: center;
+            aspect-ratio: 1 / 1;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+        .image-slot:hover {
+            background-color: rgba(212, 175, 55, 0.15);
+            border-style: solid;
+        }
+
+        /* Warna Kustom Brand Moonlight */
+        .text-royal { color: #D4AF37; }
+        .text-obsidian { color: #0D0D0D; }
+        .text-stone { color: #8C8C8C; }
+        .text-pearl { color: #F8F6F2; }
+        .text-champagne { color: #EAD8A6; }
+        .bg-royal { background-color: #D4AF37; }
+        .bg-obsidian { background-color: #0D0D0D; }
+    </style>
+</head>
+<body class="bg-[#F8F6F2] p-4">
+
+    <!-- ==================== SLIDE 1: COVER ==================== -->
+    <section class="slide-container flex-col text-center justify-center">
+        <!-- Logo: LUX Emas, ÓRA Hitam, Font Cinzel -->
+        <h1 class="font-cinzel text-8xl tracking-[0.15em] mb-4">
+            <span class="text-[#D4AF37]">LUX</span><span class="text-[#0D0D0D]">ÓRA</span>
+        </h1>
+        <div class="gold-line-long my-4 mx-auto"></div>
+        <p class="text-stone text-lg tracking-[0.2em] uppercase mt-2 font-medium">Shine Beyond Time</p>
+        <p class="text-stone text-xs tracking-widest uppercase mt-8">Modern Minimalist Jewelry</p>
+        
+        <div class="mt-12 w-full max-w-sm aspect-[3/1] bg-white border border-royal/30 shadow-sm rounded-lg flex items-center justify-center text-stone text-sm image-slot p-4">
+            [ Tempatkan Gambar Cincin Unggulan di Sini ]
+        </div>
+        <div class="absolute bottom-8 right-10 text-stone/40 text-[10px] tracking-wider uppercase">LUXÓRA · 2026</div>
+    </section>
+
+    <!-- ==================== SLIDE 2: BRAND STORY ==================== -->
+    <section class="slide-container text-left">
+        <div class="w-full max-w-4xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-6 gold-border-left">Brand Story</h2>
+            <p class="text-stone text-lg leading-relaxed font-light">
+                "Setiap perhiasan bukan hanya aksesori, tetapi simbol momen berharga dan pencapaian hidup.<br>
+                <span class="text-obsidian font-medium">LUXÓRA</span> hadir untuk menghadirkan kilau yang mampu menemani setiap perjalanan dan meninggalkan kesan yang tak lekang oleh waktu."
+            </p>
+            <div class="mt-8 w-full max-w-md h-48 image-slot border-royal/30 bg-white/50 p-4 text-xs">
+                [ Tempatkan Ilustrasi atau Foto Brand Story di sini ]
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: ARTI NAMA ==================== -->
+    <section class="slide-container text-center">
+        <div class="w-full max-w-3xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-2">Arti Nama</h2>
+            <div class="gold-line-long mx-auto mb-6"></div>
+            <p class="text-stone text-base font-light leading-relaxed">
+                <span class="text-obsidian font-medium">LUXÓRA</span> berasal dari kata <span class="text-royal italic font-cinzel">Lux</span> (bahasa Latin) yang berarti cahaya atau kilau, dipadukan dengan akhiran <span class="text-royal italic font-cinzel">-ora</span> yang memberi kesan anggun dan elegan.
+            </p>
+            <div class="mt-8 p-6 bg-white shadow-sm border-l-4 border-royal max-w-xl mx-auto">
+                <p class="text-obsidian text-lg italic font-cinzel leading-relaxed">"LUXÓRA melambangkan kilau kemewahan yang memancarkan keindahan, kepercayaan diri, dan nilai yang abadi."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: FILOSOFI BRAND ==================== -->
+    <section class="slide-container text-center">
+        <div class="w-full max-w-3xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-4">Filosofi Brand</h2>
+            <div class="gold-line-long mx-auto mb-6"></div>
+            <p class="text-stone text-base font-light leading-relaxed">
+                "LUXÓRA berasal dari kata <span class="text-royal font-cinzel">Lux</span> yang berarti cahaya. Cahaya melambangkan harapan, kepercayaan diri, dan keindahan yang terpancar dari setiap individu.<br><br>
+                LUXÓRA percaya bahwa perhiasan bukan hanya pelengkap penampilan, tetapi simbol ekspresi diri, pencapaian, dan momen berharga."
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: VISI ==================== -->
+    <section class="slide-container text-center">
+        <div class="w-full max-w-2xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-4">Visi</h2>
+            <div class="gold-line-long mx-auto mb-8"></div>
+            <p class="text-stone text-xl font-light leading-relaxed">Menjadi merek perhiasan yang menghadirkan keindahan, kualitas, dan makna dalam setiap karya.</p>
+            <div class="mt-10 w-20 h-20 mx-auto rounded-full bg-white shadow-sm border border-royal/20 flex items-center justify-center text-royal text-3xl">✦</div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: MISI ==================== -->
+    <section class="slide-container">
+        <div class="w-full max-w-3xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-6 gold-border-left">Misi</h2>
+            <ul class="space-y-4 text-stone text-base font-light">
+                <li class="flex items-start gap-3"><span class="text-royal font-bold mt-1">•</span> Menghasilkan perhiasan berkualitas tinggi.</li>
+                <li class="flex items-start gap-3"><span class="text-royal font-bold mt-1">•</span> Mengutamakan desain elegan dan modern.</li>
+                <li class="flex items-start gap-3"><span class="text-royal font-bold mt-1">•</span> Memberikan produk yang bernilai dan tahan lama.</li>
+                <li class="flex items-start gap-3"><span class="text-royal font-bold mt-1">•</span> Membangun kepercayaan pelanggan melalui kualitas dan pelayanan.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 7: TARGET PASAR ==================== -->
+    <section class="slide-container">
+        <div class="w-full max-w-4xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-6 gold-border-left">Target Pasar</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                    <h3 class="text-royal font-cinzel text-lg mb-1">Usia</h3>
+                    <p class="text-obsidian text-2xl font-cinzel">17 – 35 Tahun</p>
+                </div>
+                <div class="p-6 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                    <h3 class="text-royal font-cinzel text-lg mb-1">Gender</h3>
+                    <p class="text-obsidian text-2xl font-cinzel">Unisex</p>
+                    <p class="text-stone text-[10px] mt-1">(Laki-laki & Perempuan)</p>
+                </div>
+                <div class="p-6 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                    <h3 class="text-royal font-cinzel text-lg mb-1">Gaya Hidup</h3>
+                    <p class="text-obsidian text-base font-cinzel">Remaja & Dewasa Muda</p>
+                    <p class="text-stone text-[10px] mt-1">Menyukai perhiasan elegan, modern, dan simpel untuk dipakai sehari-hari maupun acara spesial.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 8: NILAI BRAND ==================== -->
+    <section class="slide-container text-center">
+        <div class="w-full max-w-4xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-10">Nilai Brand</h2>
+            <div class="grid grid-cols-3 md:grid-cols-5 gap-4">
+                <div class="w-28 h-28 mx-auto rounded-full border border-royal bg-white shadow-sm flex items-center justify-center text-obsidian font-cinzel text-base">Elegan</div>
+                <div class="w-28 h-28 mx-auto rounded-full border border-royal bg-white shadow-sm flex items-center justify-center text-obsidian font-cinzel text-base">Modern</div>
+                <div class="w-28 h-28 mx-auto rounded-full border border-royal bg-white shadow-sm flex items-center justify-center text-obsidian font-cinzel text-base">Berkualitas</div>
+                <div class="w-28 h-28 mx-auto rounded-full border border-royal bg-white shadow-sm flex items-center justify-center text-obsidian font-cinzel text-base">Timeless</div>
+                <div class="w-28 h-28 mx-auto rounded-full border border-royal bg-white shadow-sm flex items-center justify-center text-obsidian font-cinzel text-base">Percaya Diri</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 9: KONSEP DESAIN ==================== -->
+    <section class="slide-container text-center">
+        <div class="w-full max-w-3xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-2">Konsep Desain</h2>
+            <h3 class="text-royal text-sm tracking-[0.2em] uppercase mb-6 font-medium">Modern Minimalist Elegance</h3>
+            <div class="grid grid-cols-2 gap-4 text-left text-stone text-sm font-light">
+                <div class="p-4 bg-white/70 rounded border border-royal/20"><span class="text-obsidian font-medium">Minimalis:</span> Bentuk cincin polos dengan proporsi rapi.</div>
+                <div class="p-4 bg-white/70 rounded border border-royal/20"><span class="text-obsidian font-medium">Modern:</span> Garis lurus, bevel tipis, atau lekukan halus.</div>
+                <div class="p-4 bg-white/70 rounded border border-royal/20"><span class="text-obsidian font-medium">Elegant:</span> Finishing high polish atau kombinasi glossy dan doff.</div>
+                <div class="p-4 bg-white/70 rounded border border-royal/20"><span class="text-obsidian font-medium">Nyaman:</span> Didesain untuk dipakai sehari-hari.</div>
+                <div class="p-4 bg-white/70 rounded border border-royal/20 col-span-2"><span class="text-obsidian font-medium">Timeless:</span> Tetap menarik meskipun tren berubah.</div>
+                <div class="p-4 bg-white/70 rounded border border-royal/20 col-span-2"><span class="text-obsidian font-medium">Versatile:</span> Cocok dipadukan dengan berbagai gaya berpakaian.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 10: PEMBEDA BRAND ==================== -->
+    <section class="slide-container text-center">
+        <div class="w-full max-w-3xl mx-auto">
+            <h2 class="font-cinzel text-5xl text-obsidian mb-6">Pembeda Brand</h2>
+            <div class="gold-line-long mx-auto mb-6"></div>
+            <blockquote class="text-obsidian text-lg font-cinzel font-light leading-relaxed">
+                "LUXÓRA mengusung konsep <span class="text-royal font-medium">Modern Minimalist Jewelry</span>. Kami percaya bahwa kemewahan tidak harus ditunjukkan melalui ornamen yang berlebihan. Keindahan hadir dari proporsi yang seimbang, garis yang bersih, dan kualitas pengerjaan yang presisi."
+            </blockquote>
+            <p class="text-stone text-sm font-light mt-6">Oleh karena itu, setiap cincin LUXÓRA dirancang sederhana, elegan, nyaman dipakai sehari-hari, dan tetap memiliki nilai estetika yang tinggi.</p>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 11: KOLEKSI SIGNATURE (4 SLOT GAMBAR) ==================== -->
+    <section class="slide-container flex-col text-center">
+        <h2 class="font-cinzel text-4xl text-obsidian mb-2">Koleksi Signature</h2>
+        <p class="text-stone text-xs tracking-widest uppercase mb-6">Empat Desain Ikonik</p>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-4xl">
+            <!-- Slot 1: Luxora Line -->
+            <div class="p-4 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                <div class="image-slot w-full h-32 mb-3 p-2 text-[10px]">[ Tempel Gambar Luxora Line ]</div>
+                <h4 class="font-cinzel text-royal text-sm">Luxora Line</h4>
+                <p class="text-stone text-[10px]">Simbol perjalanan hidup</p>
+            </div>
+            <!-- Slot 2: Luxora Edge -->
+            <div class="p-4 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                <div class="image-slot w-full h-32 mb-3 p-2 text-[10px]">[ Tempel Gambar Luxora Edge ]</div>
+                <h4 class="font-cinzel text-royal text-sm">Luxora Edge</h4>
+                <p class="text-stone text-[10px]">Kesan modern dan tegas</p>
+            </div>
+            <!-- Slot 3: Luxora Flow -->
+            <div class="p-4 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                <div class="image-slot w-full h-32 mb-3 p-2 text-[10px]">[ Tempel Gambar Luxora Flow ]</div>
+                <h4 class="font-cinzel text-royal text-sm">Luxora Flow</h4>
+                <p class="text-stone text-[10px]">Perjalanan & pertumbuhan</p>
+            </div>
+            <!-- Slot 4: Luxora Core -->
+            <div class="p-4 bg-white shadow-sm border border-royal/20 rounded-lg text-center">
+                <div class="image-slot w-full h-32 mb-3 p-2 text-[10px]">[ Tempel Gambar Luxora Core ]</div>
+                <h4 class="font-cinzel text-royal text-sm">Luxora Core</h4>
+                <p class="text-stone text-[10px]">Kualitas material terbaik</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 12: DETAIL MATERIAL & FINISHING ==================== -->
+    <section class="slide-container flex-col text-center">
+        <h2 class="font-cinzel text-4xl text-obsidian mb-6">Material & Finishing</h2>
+        <div class="grid grid-cols-2 gap-6 w-full max-w-2xl">
+            <div class="p-4 bg-white/70 border border-royal/20 rounded-lg">
+                <h4 class="font-cinzel text-royal">Emas 17K & 18K</h4>
+                <p class="text-stone text-xs mt-1">Kualitas premium, tahan lama, dan bernilai tinggi.</p>
+            </div>
+            <div class="p-4 bg-white/70 border border-royal/20 rounded-lg">
+                <h4 class="font-cinzel text-royal">Silver 925</h4>
+                <p class="text-stone text-xs mt-1">Alternatif elegan dengan kilau abadi.</p>
+            </div>
+            <div class="p-4 bg-white/70 border border-royal/20 rounded-lg col-span-2">
+                <h4 class="font-cinzel text-royal">Finishing Premium</h4>
+                <p class="text-stone text-xs mt-1">Mirror Polish, High Polish, atau Satin Finish yang dikerjakan dengan presisi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 13: COLOR PALETTE ==================== -->
+    <section class="slide-container text-center">
+        <h2 class="font-cinzel text-5xl text-obsidian mb-8">Color Palette</h2>
+        <div class="flex flex-wrap justify-center gap-8 max-w-4xl">
+            <div><div class="w-20 h-20 mx-auto rounded-full bg-[#0D0D0D] border-2 border-white shadow-md"></div><p class="text-obsidian text-xs mt-2 font-medium">Obsidian Black<br><span class="text-stone font-normal">#0D0D0D</span></p></div>
+            <div><div class="w-20 h-20 mx-auto rounded-full bg-[#D4AF37] shadow-[0_0_15px_rgba(212,175,55,0.3)] border-2 border-white"></div><p class="text-obsidian text-xs mt-2 font-medium">Royal Gold<br><span class="text-stone font-normal">#D4AF37</span></p></div>
+            <div><div class="w-20 h-20 mx-auto rounded-full bg-[#EAD8A6] border-2 border-white shadow-md"></div><p class="text-obsidian text-xs mt-2 font-medium">Champagne Gold<br><span class="text-stone font-normal">#EAD8A6</span></p></div>
+            <div><div class="w-20 h-20 mx-auto rounded-full bg-[#F8F6F2] border-2 border-stone/30 shadow-md"></div><p class="text-obsidian text-xs mt-2 font-medium">Pearl White<br><span class="text-stone font-normal">#F8F6F2</span></p></div>
+            <div><div class="w-20 h-20 mx-auto rounded-full bg-[#8C8C8C] border-2 border-white shadow-md"></div><p class="text-obsidian text-xs mt-2 font-medium">Stone Grey<br><span class="text-stone font-normal">#8C8C8C</span></p></div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 14: TYPOGRAPHY ==================== -->
+    <section class="slide-container text-center">
+        <h2 class="font-cinzel text-5xl text-obsidian mb-6">Typography</h2>
+        <div class="flex flex-col gap-4 items-center">
+            <div><span class="text-stone text-[10px] tracking-widest uppercase block mb-1">Logo & Judul Utama</span><span class="text-obsidian text-5xl font-cinzel tracking-[0.1em]">CINZEL</span></div>
+            <div class="w-24 h-[1px] bg-royal/30"></div>
+            <div><span class="text-stone text-[10px] tracking-widest uppercase block mb-1">Body Text & Isi Slide</span><span class="text-obsidian text-3xl font-normal tracking-[0.05em]">Montserrat</span></div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 15: MOCKUP BRAND & PACKAGING ==================== -->
+    <section class="slide-container flex-col text-center">
+        <h2 class="font-cinzel text-4xl text-obsidian mb-6">Mockup Brand & Packaging</h2>
+        <div class="grid grid-cols-3 gap-6 w-full max-w-3xl">
+            <div class="image-slot h-32 bg-white/70 border-royal/30 text-[10px] p-2">[ Box Beludru Premium ]</div>
+            <div class="image-slot h-32 bg-white/70 border-royal/30 text-[10px] p-2">[ Shopping Bag Eksklusif ]</div>
+            <div class="image-slot h-32 bg-white/70 border-royal/30 text-[10px] p-2">[ Kartu Garansi & Sertifikat ]</div>
+            <div class="image-slot h-32 bg-white/70 border-royal/30 col-span-1 text-[10px] p-2">[ Kotak Cincin Mewah ]</div>
+            <div class="image-slot h-32 bg-white/70 border-royal/30 col-span-1 text-[10px] p-2">[ Paper Wrap / Pembungkus ]</div>
+            <div class="image-slot h-32 bg-white/70 border-royal/30 col-span-1 text-[10px] p-2">[ Thank You Card ]</div>
+        </div>
+    </section>
+
+    <!-- ==================== SLIDE 16: PENUTUP ==================== -->
+    <section class="slide-container flex-col text-center bg-[#F8F6F2]">
+        <h1 class="font-cinzel text-8xl tracking-[0.15em] mb-4">
+            <span class="text-[#D4AF37]">LUX</span><span class="text-[#0D0D0D]">ÓRA</span>
+        </h1>
+        <p class="text-royal text-lg tracking-[0.3em] uppercase mt-2 font-cinzel">Shine Beyond Time</p>
+        <div class="w-24 h-[1px] bg-royal/60 my-8"></div>
+        <p class="text-stone text-xs tracking-[0.2em] uppercase">Terima kasih</p>
+        <div class="absolute bottom-8 right-10 text-stone/40 text-[10px] tracking-wider uppercase">LUXÓRA · 2026</div>
+    </section>
+
+</body>
+</html>
